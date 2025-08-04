@@ -1,0 +1,10 @@
+The images folder is intended to contain placeholder images. Since I cannot create actual image files, I will provide a list of URLs for placeholder images that you can use in your project. You can create image files using these URLs or simply reference them in your HTML.
+
+Here are the placeholder image URLs:
+
+1. images/artwork1.jpg - https://picsum.photos/400/300?random=1
+2. images/artwork2.jpg - https://picsum.photos/400/300?random=2
+3. images/artwork3.jpg - https://picsum.photos/400/300?random=3
+4. images/artwork4.jpg - https://picsum.photos/400/300?random=4
+
+You can create the image files in the images folder using these URLs or use them directly in your HTML code.
